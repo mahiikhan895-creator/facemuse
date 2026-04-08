@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Soft Shadow -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#1A000000" />
+            <padding android:bottom="2dp" />
+        </shape>
+    </item>
+    <!-- Main Circle -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#F5F0FF" />
+        </shape>
+    </item>
+</layer-list>
